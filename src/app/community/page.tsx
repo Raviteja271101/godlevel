@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import CropMarks from "@/components/CropMarks";
 import Reveal from "@/components/Reveal";
 import CommunityWays from "@/components/CommunityWays";
+import SpreadWords from "@/components/SpreadWords";
 import { initiative, video, ways, cta } from "@/data/community";
 
 export const metadata: Metadata = {
@@ -82,7 +83,7 @@ export default function CommunityPage() {
       <section className="gutter py-20 md:py-28">
         <Reveal className="lg:px-12 xl:px-20">
           <div className="hairline flex flex-col gap-6 pt-10 md:flex-row md:items-end md:justify-between">
-            <p className="display t-statement max-w-2xl">{cta.headline}</p>
+            <SpreadWords text={cta.headline} className="display t-statement max-w-2xl" />
             <a href={cta.action.href} className="arrow-link shrink-0">
               {cta.action.label}
             </a>
