@@ -25,7 +25,7 @@ export type Event = {
   blurb: string;
   /** Body copy on the detail page, one string per paragraph. */
   paragraphs: string[];
-  /** Ticket price in EUR — added to the cart when the Tickets CTA is used. */
+  /** Ticket price in INR — added to the cart when the Tickets CTA is used. */
   ticketPrice?: number;
 };
 
@@ -33,7 +33,7 @@ export const events: Event[] = [
   {
     slug: "godlevel-tbilisi",
     name: "Workshops",
-    code: "SL:001",
+    code: "GL:001",
     city: "Tbilisi",
     country: "Georgia",
     venue: "The Sulphur Baths",
@@ -47,17 +47,17 @@ export const events: Event[] = [
     artwork: "/media/gal-01.jpg",
     artworkBy: "Studio Kviri",
     blurb:
-      "Twelve hours below street level in a domed brick bathhouse, steam still running. Capacity 340.",
+      "Twelve hours below street level in a domed 17th-century bathhouse. Open workshops and cyphers by day, a closing showcase after dark. Capacity 340.",
     paragraphs: [
       "Twelve hours below street level, in a domed brick bathhouse that has been running hot since the seventeenth century.",
-      "The steam stays on. Bring less than you think you need.",
-      "Capacity is 340 and this one is gone.",
+      "A day of open workshops and cyphers that builds to a showcase once it gets dark. Come to learn, stay to move.",
+      "Capacity is 340, and this one is gone.",
     ],
   },
   {
     slug: "godlevel-reykjavik",
     name: "RunClub",
-    code: "SL:002",
+    code: "GL:002",
     city: "Reykjavík",
     country: "Iceland",
     venue: "Geothermal Hall",
@@ -71,17 +71,17 @@ export const events: Event[] = [
     artwork: "/media/gal-04.jpg",
     artworkBy: "Halla Prent",
     blurb:
-      "A decommissioned turbine hall on the edge of the lava field. Sunrise set starts at 09:40.",
+      "A dawn run across the lava field into a decommissioned turbine hall, ending on a sunrise showcase. The run sets off at 05:40.",
     paragraphs: [
       "A decommissioned turbine hall on the edge of the lava field, unheated and enormous.",
-      "The sunrise set starts at 09:40 and runs until the room gets too bright to continue.",
-      "Final release of tickets now on sale.",
+      "The run sets off at 05:40 and arrives as the sun does; the showcase runs until the room gets too bright to continue.",
+      "Final release of places now open.",
     ],
   },
   {
     slug: "godlevel-agafay",
     name: "Godlevel Festival",
-    code: "SL:003",
+    code: "GL:003",
     city: "Agafay",
     country: "Morocco",
     venue: "The Desert Floor",
@@ -96,16 +96,18 @@ export const events: Event[] = [
     artwork: "/media/gal-06.jpg",
     artworkBy: "Atlas Press Works",
     blurb:
-      "Forty kilometres of stone desert, one rig, no roof. Shuttles run from Marrakech from 16:00.",
+      "Forty kilometres of stone desert, one stage, no roof. Two days of performances, battles and workshops. Shuttles from Marrakech from 16:00.",
     paragraphs: [
-      "Forty kilometres of stone desert, one rig, and no roof over any of it.",
-      "Shuttles run from Marrakech from 16:00. There is no other way in, and no way out until morning.",
+      "Forty kilometres of stone desert, one stage, and no roof over any of it.",
+      "Two days of performances, breaking battles and open workshops. Shuttles run from Marrakech from 16:00 — there is no other way in, and no way out until morning.",
       "Dress for cold. It drops further than people expect.",
     ],
+    ticketPrice: 2499,
   },
   {
     slug: "godlevel-naxos",
-    code: "SL:004",
+    name: "Breaking Battle",
+    code: "GL:004",
     city: "Naxos",
     country: "Greece",
     venue: "Marble Quarry",
@@ -119,16 +121,18 @@ export const events: Event[] = [
     artwork: "/media/gal-03.jpg",
     artworkBy: "Marbleworks",
     blurb:
-      "A working quarry cut into white rock, unused since 1974. Natural reverb, nine seconds long.",
+      "A breaking battle cut into white rock, natural reverb nine seconds long. Two crews, no support, one long night.",
     paragraphs: [
       "A quarry cut into white rock, unworked since 1974 and left exactly as it was.",
-      "The natural reverb runs to nine seconds. Both acts have written for it specifically.",
-      "Two performances, no support, one long night.",
+      "The natural reverb runs to nine seconds; the live band has written for it, and the crews have trained for it.",
+      "Two crews, no support, one long night.",
     ],
+    ticketPrice: 1299,
   },
   {
     slug: "godlevel-tallinn",
-    code: "SL:005",
+    name: "Showcase",
+    code: "GL:005",
     city: "Tallinn",
     country: "Estonia",
     venue: "Linnahall Ruins",
@@ -142,16 +146,17 @@ export const events: Event[] = [
     artwork: "/media/gal-07.jpg",
     artworkBy: "Kordon Studio",
     blurb:
-      "Concrete amphitheatre on the Baltic, built for 1980 and abandoned since. Dress for weather.",
+      "A concrete amphitheatre on the Baltic, built for 1980 and abandoned since. A cross-discipline showcase under open sky. Dress for weather.",
     paragraphs: [
       "A concrete amphitheatre on the Baltic, built for 1980 and left to the sea ever since.",
-      "Half of it is open to the sky. Dress for whatever December decides to do.",
+      "Half of it is open to the sky. A showcase that moves between dance, sound and performance.",
       "Line-up and exact entrance to be confirmed closer to the date.",
     ],
   },
   {
     slug: "godlevel-valparaiso",
-    code: "SL:006",
+    name: "Rooftops",
+    code: "GL:006",
     city: "Valparaíso",
     country: "Chile",
     venue: "Cerro Alegre Rooftops",
@@ -165,10 +170,10 @@ export const events: Event[] = [
     artwork: "/media/gal-05.jpg",
     artworkBy: "Taller Cerro",
     blurb:
-      "Six connected rooftops above the port, one sound system per building. Season closer.",
+      "Six connected rooftops above the port, a different discipline on each. The season closer.",
     paragraphs: [
-      "Six connected rooftops above the port, each with its own sound system and its own room.",
-      "You move between them across the roofs. Nobody has ever heard the same night twice.",
+      "Six connected rooftops above the port, each with its own crew and its own room.",
+      "You move between them across the roofs. Nobody has ever experienced the same night twice.",
       "The season closer.",
     ],
   },

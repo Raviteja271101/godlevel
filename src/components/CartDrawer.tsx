@@ -14,7 +14,7 @@ import { formatPrice as currency } from "@/lib/price";
  *  - Header: the #333 ▪ CART (N ITEMS) tag and a square × close.
  *  - Lines: 2:3 thumbnail, name, size, price, a boxed − n + stepper and a
  *    round remove button.
- *  - Footer: SUBTOTAL, the VAT note and a red full-width CHECKOUT.
+ *  - Footer: SUBTOTAL, the GST note and a red full-width CHECKOUT.
  */
 export default function CartDrawer() {
   const { items, open, count, subtotal, remove, setQty, closeCart } = useCart();
@@ -108,7 +108,7 @@ export default function CartDrawer() {
             <span>Subtotal</span>
             <span>{currency(subtotal)}</span>
           </div>
-          <p className="mt-4 opacity-50">Shipping and VAT calculated at checkout</p>
+          <p className="mt-4 opacity-50">Shipping and GST calculated at checkout</p>
           {items.length === 0 ? (
             <span className="mt-6 block rounded-[2px] bg-bubble px-4 py-[14px] text-center text-white opacity-40">
               Checkout

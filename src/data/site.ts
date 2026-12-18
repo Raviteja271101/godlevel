@@ -7,9 +7,9 @@ export const site = {
   /* Shown over the hero video; the description above is for search results. */
   intro: "Godlevel is a platform for exploring culture, community, and new experiences.",
   founded: 2017,
-  base: "Lisbon — Tbilisi — Reykjavík",
-  email: "hello@godlevel.example",
-  press: "press@godlevel.example",
+  base: "Mumbai, India — moving city to city",
+  email: "hello@godlevel.in",
+  press: "press@godlevel.in",
 } as const;
 
 export const nav = [
@@ -43,7 +43,8 @@ export const socials = [
 ] as const;
 export const contact = {
   email: "hello@godlevel.in",
-  phone: "+91 XXXXX XXXXX",
+  // Placeholder number — swap for the real line before going live.
+  phone: "+91 98765 43210",
 } as const;
 
 
@@ -76,5 +77,6 @@ export const footerBlurb = [
   "new experiences",
 ] as const;
 
-/** One line per row, as printed in the footer. */
-export const address = ["Godlevel", "[Full Address]", "Mumbai, Maharashtra, India"] as const;
+/** One line per row, as printed in the footer. Neighbourhood-level only —
+    swap in the real street address before going live. */
+export const address = ["Godlevel Studio", "Bandra West", "Mumbai, Maharashtra 400050, India"] as const;

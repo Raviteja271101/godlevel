@@ -16,7 +16,7 @@ export default function ShopPage() {
       <ShopGrid label={`${site.name} shop`} products={products} />
 
       <p className="hairline mt-16 pt-6 opacity-60">
-        Free shipping over &euro;100 &nbsp;/&nbsp; 30-day returns &nbsp;/&nbsp; All prices include VAT
+        Free shipping over ₹2,000 &nbsp;/&nbsp; 30-day returns &nbsp;/&nbsp; All prices include GST
       </p>
     </section>
   );

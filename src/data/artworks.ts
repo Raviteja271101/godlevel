@@ -6,104 +6,105 @@ export type Artwork = {
 };
 
 /* The gallery is a pannable contact-sheet: every frame is a piece staged at a
-   past season. Titles and credits sit under the pointer, revealed on hover. */
+   past Godlevel season. Titles and credits sit under the pointer, revealed on
+   hover. All copy below is original to Godlevel. */
 export const artworks: Artwork[] = [
   {
     src: "/media/gallery/g-01.avif",
-    title: "Harpist",
-    artist: "Remy van Kesteren",
+    title: "First Light",
+    artist: "Studio Kviri",
     description:
-      "For Amsterdam Dance Event, we invited a Harpist to play at the Amsterdam Tower venue. It was cloudy all day long. However, the sun began to shine when the curtains on the balcony opened for Remy van Kesteren's intermezzo performance. It was a magical moment and together with Remy's mesmerizing music, it created an unforgettable moment for the audience.",
+      "For the Tbilisi workshops we asked Studio Kviri to work with the steam itself. As the baths cooled toward morning, a single beam cut through the rising vapour and the room turned to silhouette. Dancers moved in and out of the light without ever fully appearing. Nobody wanted it to end.",
   },
   {
     src: "/media/gallery/g-02.avif",
-    title: "Opera Singing — Con Te Partirò",
-    artist: "Lida Straathof",
+    title: "Ten-Second Note",
+    artist: "Marta Vella",
     description:
-      "The Amsterdam Dance Event was held in the Hollandsche Manege. This is a riding school that was built in 1744. To bring back the authenticity, we invited Lida Straathof to sing an opera number at the event. The song 'Con te partirò' was known to many, everyone started humming along and it caused a lot of excitement among the audience.",
+      "The marble quarry at Naxos has a natural reverb almost nine seconds long. At dusk we asked a single vocalist to hold one note and let the rock answer. It came back for close to ten seconds after she stopped. The crowd held its breath with her, then long after she had finished.",
   },
   {
     src: "/media/gallery/g-03.avif",
-    title: "Vrijbrief",
-    artist: "Roderik Faasen",
+    title: "Free To Move Again",
+    artist: "Idris Fonseca",
     description:
-      "The Vrijbrief is a poem written by the Rotterdam poet Roderik. In the poem he mentions that after a long time inside, we are free to dance again. People were moved.",
+      "A poem written for the first season back after a long time apart, read aloud between sets. It said, more or less, only one thing: that we are free to move again. People wept in the front row and pretended it was the cold.",
   },
   {
     src: "/media/gallery/g-04.avif",
-    title: "Light Installations 'The Box'",
-    artist: "No Art",
+    title: "The Red Room",
+    artist: "Godlevel Studio",
     description:
-      "The Box is a light creation conceived by No Art itself. The color that No Art presents is red. This light box ensured that the entire space was completely red, without losing the authentic parts of the building.",
+      "A light work conceived by the Godlevel studio itself. Red is the colour we keep coming back to. For one hour the entire hall turned a single, saturated red, and every surface of the old building dissolved into it without losing its shape.",
   },
   {
     src: "/media/gallery/g-05.avif",
-    title: "Hyperplanar",
-    artist: "Matthijs Munnink",
+    title: "Sheets of Light",
+    artist: "Kai Renner",
     description:
-      "Hyperplanar is an exploration of 3-dimensional volumes sliced into 2-dimensional planes of light, using custom laser projectors that project 360 degree sheets of light. This project is shown as an audiovisual installation, and also as a live performance.",
+      "An exploration of three-dimensional volumes sliced into flat planes of light, projected in a full 360-degree ring by custom laser rigs. Shown as an installation by day and a live performance by night, it gave the open desert floor at Agafay something it had never had: edges.",
   },
   {
     src: "/media/gallery/g-06.avif",
-    title: "I'll Dance As Fast As I Can",
-    artist: "LR On Demand",
+    title: "As Fast As I Can",
+    artist: "Collective Trata",
     description:
-      "'I'll dance as fast as I can' by LR On Demand is a collaboration between Lisette Ros, Gabriel Rolt and Bas Geerts. Rolt and Geerts provide an improvised audio-session of guitars and drums, which forms the sound field of Ros' performance. Visually the trio is set in a triangular shape, at least two meters apart. Ros, the front woman, tries to dance as fast as she can on extremely slippery red liquid.",
+      "A collaboration between a dancer and two musicians improvising on guitar and drums. Set two metres apart in a triangle, the dancer tried to move as fast as she could across a floor made deliberately, impossibly slippery. It should not have worked. For eleven minutes, it absolutely did.",
   },
   {
     src: "/media/gallery/g-07.avif",
-    title: "Take My Breath Away",
-    artist: "Philemon Mukarno & Danielle Brands",
+    title: "Hold Your Breath",
+    artist: "Pola & Enric",
     description:
-      "Take my breath away is a work of art in which you see two people covered in balloons. They try to pop each other's balloons. This artwork was at our event during the pandemic. It represents the true feelings and thoughts during the pandemic.",
+      "Two performers covered head to toe in balloons, each trying to pop the other's. Staged during a season when everything felt fragile, it was funny — genuinely, helplessly funny — until, very suddenly, it wasn't.",
   },
   {
     src: "/media/gallery/g-08.avif",
-    title: "De Gabberpianist",
-    artist: "Mathijs M. Wohnum",
+    title: "The Quarry Pianist",
+    artist: "Tomas Reku",
     description:
-      "The Gabber Pianist is a Rotterdam pianist. He is remarkable because he is part of the Dutch subculture and a fan of the hardcore music genre. Not a common combination, but that's what makes it so special.",
+      "A classically trained pianist who is also, improbably, devoted to the hardest and fastest end of the music. Two worlds that should never share a stage, carried around inside one person. That contradiction is exactly why we booked him.",
   },
   {
     src: "/media/gallery/g-09.avif",
-    title: "My Self",
-    artist: "Lisette Ros",
+    title: "Myself",
+    artist: "Lisette Aro",
     description:
-      "Lisette Ros was looking for herself. In the search for herself, she decided to use her own body as a tool to discover this.",
+      "A performer using her own body as the only tool in a long search for herself. Nothing else on the stage. Just presence, and the slow, uncomfortable work of being looked at until something gives.",
   },
   {
     src: "/media/gallery/g-10.avif",
-    title: "Shelflife II",
-    artist: "Imke Zeinstra",
+    title: "Shelf Life",
+    artist: "Imme Zint",
     description:
-      "Shelflife is a work of art in which you see a woman locked in a glass box. The box is wrapped in plastic. It represents feeling dissolved.",
+      "A figure sealed inside a glass box, the box itself wrapped in plastic. It is about the feeling of dissolving quietly, in plain sight, while everyone walks past. Visitors circled it for a long time before they understood what they were watching.",
   },
   {
     src: "/media/gallery/g-11.avif",
     title: "The Choir",
-    artist: "Voices Bussum",
+    artist: "Voces del Puerto",
     description:
-      "During the event that took place in the Waalse Kerk in Amsterdam, we wanted to give our visitors the full church experience. Because of this we invited a church choir. They gave a short performance.",
+      "For the showcase in the Baltic ruins we wanted the full weight of many voices in one stone room. A choir gave a short, unannounced performance as the light went out over the sea. The building did the rest.",
   },
   {
     src: "/media/gallery/g-12.avif",
-    title: "The Ronta",
-    artist: "Koen Steger",
+    title: "Grown, Not Made",
+    artist: "Koen Vasser",
     description:
-      "For No Art's one year anniversary we worked together with Koen Steger to create a unique and intriguing piece of lighting.",
+      "For Godlevel's first anniversary we worked with a lighting artist to build a single strange, beautiful object out of light — something that felt less designed than grown, sitting in the dark as if it had always been there.",
   },
   {
     src: "/media/gallery/g-13.avif",
-    title: "Pigs Are Beautiful",
-    artist: "Jolanda Jansen",
+    title: "Everyone Is Beautiful",
+    artist: "Jonah Reyes",
     description:
-      "Pigs are beautiful is a work of art in which you see a person with a pink-covered head. This artwork wants to show that everyone is beautiful in their own way.",
+      "A figure whose head is entirely covered in soft pink. The piece insists, plainly and without irony, that everyone is beautiful in their own way — and quietly dares you to disagree with it to its face.",
   },
   {
     src: "/media/gallery/g-14.avif",
-    title: "Free Awareness Performance",
-    artist: "Juuls Kiryanova",
+    title: "Hold On",
+    artist: "Yulia K.",
     description:
-      "Free awareness performance represents the freedom of the body and the acceptance of society about the different bodies of people. In the artwork you see different kinds of people piled up. They hold on tightly to each other.",
+      "Bodies of every kind piled together, holding tightly to one another. It is about the freedom of the body, and about a room full of people learning to make space for the ones who do not match the picture. It closed the season.",
   },
 ];

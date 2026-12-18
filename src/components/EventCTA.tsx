@@ -6,7 +6,7 @@ import ScrambleText from "./ScrambleText";
 import type { Event } from "@/data/events";
 import { site } from "@/data/site";
 
-const DEFAULT_TICKET_PRICE = 45;
+const DEFAULT_TICKET_PRICE = 999;
 
 /**
  * The Add-to-calendar / Tickets pair pinned bottom-right for the length of

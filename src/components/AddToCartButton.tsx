@@ -54,7 +54,7 @@ export default function AddToCartButton({ product }: { product: Product }) {
         </button>
       )}
 
-      <p className="mt-[27px] text-[0.85em] opacity-50">Free shipping for orders above &euro;100</p>
+      <p className="mt-[27px] text-[0.85em] opacity-50">Free shipping on orders above ₹2,000</p>
     </div>
   );
 }

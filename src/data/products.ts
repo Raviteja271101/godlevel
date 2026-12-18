@@ -19,7 +19,7 @@ export const products: Product[] = [
   {
     name: "Halogen Tee",
     detail: "Heavyweight cotton — Black",
-    price: 45,
+    price: 1499,
     image: "/media/shop-06.jpg",
     sizes: APPAREL,
     materials: "Heavyweight cotton jersey.",
@@ -29,7 +29,7 @@ export const products: Product[] = [
   {
     name: "Field Hoodie",
     detail: "Brushed loopback — Black",
-    price: 120,
+    price: 3499,
     image: "/media/shop-02.jpg",
     sizes: APPAREL,
     materials: "Brushed cotton loopback.",
@@ -39,7 +39,7 @@ export const products: Product[] = [
   {
     name: "Six-Panel Cap",
     detail: "Washed twill — Black",
-    price: 40,
+    price: 1299,
     image: "/media/shop-03.jpg",
     materials: "Washed cotton twill.",
     care: "Spot clean only.",
@@ -48,7 +48,7 @@ export const products: Product[] = [
   {
     name: "Archive Tote",
     detail: "16oz canvas — Natural",
-    price: 25,
+    price: 899,
     image: "/media/shop-04.jpg",
     materials: "16oz cotton canvas.",
     care: "Spot clean only.",
@@ -57,7 +57,7 @@ export const products: Product[] = [
   {
     name: "Core Tee",
     detail: "Heavyweight cotton — Bone",
-    price: 45,
+    price: 1499,
     image: "/media/shop-05.jpg",
     sizes: APPAREL,
     materials: "Heavyweight cotton jersey.",
@@ -65,9 +65,9 @@ export const products: Product[] = [
     fit: "Boxy, relaxed fit. True to size.",
   },
   {
-    name: "SL:003 Tour Tee",
+    name: "GL:003 Tour Tee",
     detail: "Printed in Naxos — Black",
-    price: 55,
+    price: 1799,
     image: "/media/shop-01.jpg",
     soldOut: true,
     sizes: APPAREL,
