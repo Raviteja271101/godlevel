@@ -60,6 +60,18 @@
   textarea {
     text-transform: inherit;
   }
+
+  /* Tailwind 4 leaves buttons with the arrow. Anything that acts on a click
+     shows the hand; a disabled control does not. In the base layer, so a
+     cursor-* class (drag areas, the gallery backdrop) still wins. */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  select:not(:disabled),
+  summary,
+  input:is([type="checkbox"], [type="radio"], [type="submit"]):not(:disabled),
+  label:has(input:is([type="checkbox"], [type="radio"]):not(:disabled)) {
+    cursor: pointer;
+  }
 }
 
 @layer components {
