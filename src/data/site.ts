@@ -17,6 +17,7 @@ export const nav = [
   { label: "Godlevel Collective", href: "/label" },
   { label: "Gallery", href: "/gallery" },
   { label: "Shop", href: "/shop" },
+  { label: "Levels", href: "/levels" },
   { label: "Community", href: "/community" },
   { label: "About", href: "/about" },
 ] as const;
@@ -34,6 +35,7 @@ export const navGroups: { label: string; href: string; count?: number }[][] = [
   [
     { label: "About", href: "/about" },
     { label: "Community", href: "/community" },
+    { label: "Levels", href: "/levels" },
   ],
 ];
 
@@ -57,6 +59,7 @@ export const footerColumns = [
       { label: "Experiences", href: "/events" },
       { label: "Collective", href: "/label" },
       { label: "Community", href: "/community" },
+      { label: "Levels", href: "/levels" },
       { label: "Partners", href: "/#partners" },
       { label: "Contact", href: "/contact" },
     ],

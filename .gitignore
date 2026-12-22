@@ -45,3 +45,6 @@ next-env.d.ts
 
 # local design backup (kept out of the repo)
 .design-v1-backup
+
+# the template with no secrets in it stays tracked
+!.env.example

@@ -27,20 +27,20 @@ export default function SmoothScroll() {
     frame = requestAnimationFrame(raf);
 
     /* The mobile menu sets data-menu-open on <html>; the cart drawer sets
-       data-cart-open. Pause here while either is up: body overflow stops the
-       user scrolling, but not Lenis, which drives the page with scripted
-       scrolls of its own. */
+       data-cart-open; the Levels panels set data-modal-open. Pause here while
+       any is up: body overflow stops the user scrolling, but not Lenis, which
+       drives the page with scripted scrolls of its own. */
+    const PANEL_FLAGS = ["data-menu-open", "data-cart-open", "data-modal-open"];
     const syncPanels = () => {
       const root = document.documentElement;
-      if (root.hasAttribute("data-menu-open") || root.hasAttribute("data-cart-open"))
-        lenis.stop();
+      if (PANEL_FLAGS.some((flag) => root.hasAttribute(flag))) lenis.stop();
       else lenis.start();
     };
     syncPanels();
     const menuWatch = new MutationObserver(syncPanels);
     menuWatch.observe(document.documentElement, {
       attributes: true,
-      attributeFilter: ["data-menu-open", "data-cart-open"],
+      attributeFilter: PANEL_FLAGS,
     });
 
     return () => {
